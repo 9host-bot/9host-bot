@@ -13,21 +13,10 @@
 
 </div>
 
-```console
-$ whoami
-9host-bot
-
-$ cat ~/.profile
-审计学在读，把重复劳动写成工具。
-AI Agent Skills · DeepSeek Harness 插件 · 审计自动化 · 游戏汉化
-
-$ echo $PHILOSOPHY
-"能自动化的不手动，能量化的不凭感觉。"
-
-$ ls ~/projects
-dsh-qianfan/               audit-offline-tool/        audit-sansan-skill/
-shenjisansan-perspective/  ruisibai-skill/            PathOfBuilding-PoE2-i18n/
-```
+> **审计学在读，把重复劳动写成工具。**
+> AI Agent Skills · DeepSeek Harness 插件 · 审计自动化 · 游戏汉化
+>
+> *能自动化的不手动，能量化的不凭感觉。*
 
 ## 🧰 Featured Projects
 
