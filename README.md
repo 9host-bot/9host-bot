@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36587695/README.md)
 <div align="center">
 
 <picture>
