@@ -78,9 +78,9 @@ shenjisansan-perspective/  ruisibai-skill/            PathOfBuilding-PoE2-i18n/
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=9host-bot&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=00000000&amp;area=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=9host-bot&amp;theme=github-compact&amp;hide_border=true&amp;bg_color=00000000&amp;area=true" />
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=9host-bot&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=00000000&amp;area=true" alt="Activity graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=9host-bot&amp;theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=9host-bot&amp;theme=github" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=9host-bot&amp;theme=github_dark" alt="Profile summary" />
 </picture>
 
 </div>
