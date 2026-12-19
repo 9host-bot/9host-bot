@@ -57,9 +57,9 @@ shenjisansan-perspective/  ruisibai-skill/            PathOfBuilding-PoE2-i18n/
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=9host-bot&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;theme=tokyonight&amp;bg_color=00000000&amp;cache_seconds=1800" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=9host-bot&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;theme=default&amp;bg_color=00000000&amp;cache_seconds=1800" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=9host-bot&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;theme=tokyonight&amp;bg_color=00000000" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=9host-bot&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;bg_color=00000000&amp;cache_seconds=1800" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=9host-bot&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;bg_color=00000000&amp;cache_seconds=1800" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=9host-bot&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;bg_color=00000000" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=9host-bot&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight&amp;bg_color=00000000&amp;langs_count=8&amp;cache_seconds=1800" />
